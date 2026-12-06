@@ -1,0 +1,5 @@
+Source,Market,Horizon,MAE,RMSE,R²
+Lago et al. 2021 — DNN,PJM (US),24 h,3.0,5.0,
+Lago et al. 2021 — LEAR,PJM (US),24 h,3.5,5.5,
+Nowotarski & Weron 2018,Nord Pool,24 h,2.1,3.8,
+This project — CatBoost,PJM (US),14 d,0.348,0.489,0.988

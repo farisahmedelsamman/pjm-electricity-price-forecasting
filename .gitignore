@@ -1,0 +1,14 @@
+# Raw data (~104.7 MB / ~99.9 MiB) — download from PJM Data Miner 2, see README
+da_hrl_lmps.csv
+
+# CatBoost training logs
+catboost_info/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
